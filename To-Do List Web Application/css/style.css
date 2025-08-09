@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Background gradient RevoU (Merah → Oranye) */
+  background: linear-gradient(135deg, #eb4a4a, #ff914d);
+  background-attachment: fixed;
+  position: relative;
+}
+
+/* Pattern lingkaran transparan di atas gradient */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  z-index: 1; /* Biar di atas pattern */
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.logo img {
+  height: 40px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.input-group input[type="text"],
+.input-group input[type="date"] {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #111827;
+  background-color: #f3f4f6;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #eb4a4a;
+  background-color: #fff;
+}
+
+.input-group button {
+  padding: 0.5rem 1rem;
+  background-color: #eb4a4a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.input-group button:hover {
+  background-color: #d43b3b;
+  transform: translateY(-2px);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.actions select,
+.actions button {
+  padding: 0.45rem 0.8rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.actions select:hover {
+  background-color: #e5e7eb;
+}
+
+.actions button.danger {
+  background-color: #eb4a4a;
+  color: white;
+  border: none;
+}
+
+.actions button.danger:hover {
+  background-color: #d43b3b;
+  transform: translateY(-2px);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.75rem 0.5rem;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.no-task {
+  text-align: center;
+  color: #9ca3af;
+  padding: 1rem 0;
+}
+
+/* Footer Styles */
+  .footer {
+    background: linear-gradient(90deg, #e11d48, #f43f5e); /* gradasi merah RevoU */
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 14px;
+    margin-top: 30px;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+  }
+
+  .footer p {
+    margin: 0;
+  }
+
+  .footer p:hover {
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+  }

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List Web Application</title>
+    <link rel="stylesheet" href="css/style.css"/>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Logo RevoU -->
+      <div class="logo">
+        <img src="https://revou.co/favicon.png" alt="RevoU Logo" />
+      </div>
+
+      <h1>Todo List</h1>
+
+      <div class="input-group">
+        <input type="text" id="taskInput" placeholder="Add a todo ..." />
+        <input type="date" id="dateInput" />
+        <button id="addBtn">+</button>
+      </div>
+
+      <div class="actions">
+        <select id="statusFilter">
+          <option value="all">All</option>
+          <option value="done">Done</option>
+          <option value="pending">Pending</option>
+        </select>
+        <button id="deleteAllBtn" class="danger">Delete All</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="taskTable">
+          <tr>
+            <td colspan="4" class="no-task">No task found</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>© 2025 Todo List App | By Ilham Ridho 
+          Ikrami</p>
+      </footer>
+    </div>
+
+    <script src="js/script.js"></script>   
+  </body>
+</html>
